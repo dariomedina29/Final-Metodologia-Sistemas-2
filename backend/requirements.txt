@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+databases[aiomysql]
+aiomysql
+SQLAlchemy
+python-dotenv
+bcrypt

@@ -1,0 +1,20 @@
+@base = http://127.0.0.1:8000
+
+### Register
+POST {{base}}/auth/register
+Content-Type: application/json
+
+{
+  "nombre": "Administrador",
+  "email": "admin@mail.com",
+  "password": "1234"
+}
+
+### Login
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@mail.com",
+  "password": "1234"
+}
